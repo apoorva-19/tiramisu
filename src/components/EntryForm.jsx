@@ -79,7 +79,7 @@ export default function EntryForm({ onSubmit, onClose }) {
 
   return (
     <div className="fixed inset-0 bg-tiramisu-cocoa/40 backdrop-blur-sm flex items-center justify-center z-50 p-4">
-      <div className="bg-tiramisu-cream w-full max-w-lg p-8 rounded-sm shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <div className="bg-tiramisu-cream w-full max-w-lg p-6 sm:p-8 rounded-sm shadow-2xl relative max-h-[90vh] overflow-y-auto">
         <button onClick={onClose} className="absolute top-4 right-4 text-tiramisu-cocoa/50 hover:text-tiramisu-cocoa">
           <X size={24} />
         </button>
@@ -87,10 +87,11 @@ export default function EntryForm({ onSubmit, onClose }) {
         <h2 className="text-2xl font-serif mb-8 text-center uppercase tracking-widest">New Passport Entry</h2>
         
         <form onSubmit={handleSubmit} className="space-y-8">
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1">
-              <label className="text-xs uppercase tracking-widest text-tiramisu-coffee/70">Date</label>
+              <label htmlFor="entry-date" className="text-xs uppercase tracking-widest text-tiramisu-coffee/70">Date</label>
               <input 
+                id="entry-date"
                 type="date" 
                 value={date}
                 onChange={(e) => setDate(e.target.value)}
@@ -99,8 +100,9 @@ export default function EntryForm({ onSubmit, onClose }) {
               />
             </div>
             <div className="flex flex-col gap-1">
-              <label className="text-xs uppercase tracking-widest text-tiramisu-coffee/70">Location</label>
+              <label htmlFor="entry-location" className="text-xs uppercase tracking-widest text-tiramisu-coffee/70">Location</label>
               <input 
+                id="entry-location"
                 type="text" 
                 placeholder="Cafe name..."
                 value={location}

@@ -3,7 +3,7 @@ import { Coffee, LayoutGrid, List } from 'lucide-react';
 
 export default function Header({ onAddClick, viewMode, onViewModeChange }) {
   return (
-    <header className="flex flex-col sm:flex-row justify-between items-center py-12 mb-8 gap-6">
+    <header className="flex flex-col sm:flex-row justify-between items-center py-6 sm:py-12 mb-8 gap-6">
       <div className="flex items-center gap-3">
         <Coffee className="text-tiramisu-coffee" size={32} />
         <h1 className="text-3xl font-serif tracking-tight font-light">Tiramisu Passport</h1>
